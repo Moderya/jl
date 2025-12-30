@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历 - 张三</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", Arial, sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            line-height: 1.6;
+            color: #333;
+            padding: 20px;
+        }
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        /* 全局简历标题 */
+        .resume-title {
+            text-align: center;
+            font-size: 32px;
+            color: #2c8ef8;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        /* 头部样式 */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #2c8ef8;
+        }
+        /* 在线头像样式（适配网络图片） */
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #2c8ef8;
+            object-fit: cover; /* 保证图片不变形 */
+            margin-bottom: 15px;
+        }
+        .header h1 {
+            font-size: 28px;
+            color: #2c8ef8;
+        }
+        .header p {
+            font-size: 16px;
+            color: #666;
+        }
+        /* 板块通用样式 */
+        .section {
+            margin-bottom: 25px;
+        }
+        .section h2 {
+            font-size: 20px;
+            color: #2c8ef8;
+            border-left: 4px solid #2c8ef8;
+            padding-left: 10px;
+            margin-bottom: 15px;
+        }
+        .section-content {
+            padding-left: 15px;
+        }
+        /* 个人信息样式 */
+        .info-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 30px;
+        }
+        /* 实习经历样式 */
+        .experience-item {
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #eee;
+        }
+        .experience-item:last-child {
+            border-bottom: none;
+        }
+        .experience-item h3 {
+            font-size: 18px;
+            color: #333;
+        }
+        .experience-item p {
+            color: #666;
+            margin-top: 5px;
+        }
+        /* 技能、兴趣样式 */
+        .skill-list, .hobby-list {
+            list-style: disc;
+            padding-left: 20px;
+            color: #666;
+        }
+
+        /* 移动设备适配 */
+        @media (max-width: 768px) {
+            .resume-container {
+                padding: 20px;
+            }
+            .resume-title {
+                font-size: 28px;
+            }
+            .header h1 {
+                font-size: 24px;
+            }
+            .info-list {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- 核心标题 -->
+        <h1 class="resume-title">个人简历</h1>
+
+        <!-- 头部（插入在线网络照片） -->
+        <div class="header">
+            <img 
+                class="avatar" 
+                src="https://img.icons8.com/fluency/200/000000/person-male.png" 
+                alt="个人头像"
+            >
+            <h1>陈德才</h1>
+            <p>测绘工程专业 · 在校学生</p>
+        </div>
+
+        <!-- 个人信息板块 -->
+        <div class="section">
+            <h2>个人信息</h2>
+            <div class="section-content">
+                <ul class="info-list">
+                    <li>电话：18113736937</li>
+                    <li>邮箱：72709818@qq.com</li>
+                    <li>籍贯：云南省昆明市</li>
+                    <li>政治面貌：共青团员</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 教育背景板块 -->
+        <div class="section">
+            <h2>教育背景</h2>
+            <div class="section-content">
+                <p><strong>西南林业大学 · 测绘工程专业</strong> | 2022.09 - 2026.06</p>
+                <p>主修课程：地理信息系统、测绘工程、Web开发基础等</p>
+            </div>
+        </div>
+
+        <!-- 实习实践经历板块 -->
+        <div class="section">
+            <h2>实习实践经历</h2>
+            <div class="section-content">
+                <!-- 第一段经历 -->
+                <div class="experience-item">
+                    <h3>XX测绘科技公司 · 数据处理实习生</h3>
+                    <p>时间：2024.07 - 2024.08</p>
+                    <p>工作内容：协助处理GIS数据采集与校正；参与小型项目的地图矢量化工作；使用ArcGIS工具完成数据可视化输出。</p>
+                </div>
+                <!-- 第二段经历 -->
+                <div class="experience-item">
+                    <h3>校GIS实验室 · 助理研究员</h3>
+                    <p>时间：2023.10 - 至今</p>
+                    <p>工作内容：参与校园GIS系统的基础数据整理；协助开发实验室内部的简易地图查询工具；负责数据备份与文档整理。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 技能板块 -->
+        <div class="section">
+            <h2>技能</h2>
+            <div class="section-content">
+                <ul class="skill-list">
+                    <li>计算机技能：HTML/CSS/JavaScript基础、ArcGIS操作、Office办公软件</li>
+                    <li>语言能力：普通话（流利）、英语（CET-4）</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 兴趣爱好板块 -->
+        <div class="section">
+            <h2>兴趣爱好</h2>
+            <div class="section-content">
+                <ul class="hobby-list">
+                    <li>地图绘制、户外测绘实践、编程学习</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
